@@ -1,7 +1,10 @@
 package com.pluralsight.application;
 
-import com.pluralsight.Models.BankAccount;
+import com.pluralsight.Models.*;
 import com.pluralsight.interfaces.Valuable;
+
+import java.util.ArrayList;
+import java.util.List;
 
 public class FinanceApplication {
     static void main(String[] args) {
@@ -24,5 +27,17 @@ public class FinanceApplication {
         3. What methods are available for account2?
             * getValue()
          */
+
+
+
+        Portfolio portfolio = new Portfolio("Nathan's investments", "Nathan", List.of(
+                new Gold("Gold", 4521.70, 3),
+                new CreditCard("Nathan", "123", 900),
+                new House("Big Red House", 789432, 2017, 3000, 4),
+                new Jewelry("Tennis Chain", 30000, 10),
+                account1
+        ));
+
+        System.out.println(portfolio);
     }
 }
